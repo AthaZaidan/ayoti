@@ -1,0 +1,13 @@
+{
+  "name": "tubes-iot-flame-monitor",
+  "version": "1.0.0",
+  "description": "Dashboard monitoring dan kontrol sensor api KY-026 (ESP32) berbasis Node.js dan PHP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
